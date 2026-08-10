@@ -2564,3 +2564,698 @@ Stack trace:
 #10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Web_widget->__construct()
 #11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
 #12 {main}  
+[2026-08-09 23:23:57] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Beranda.php(54): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Beranda->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:25:07] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:25:15] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:26:21] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:32:16] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:32:18] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:32:20] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Kategori.php(50): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Kategori->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:32:49] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Modul.php(54): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Modul->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:32:57] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Modul.php(54): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Modul->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:34:12] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(48): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(46): AdminModulController->__construct()
+#11 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(56): AnjunganBaseController->__construct()
+#12 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): AnjunganPengaturanController->__construct()
+#13 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#14 {main}  
+[2026-08-09 23:34:14] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(48): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(53): AdminModulController->__construct()
+#11 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): AnjunganController->__construct()
+#12 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#13 {main}  
+[2026-08-09 23:34:30] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(48): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(46): AdminModulController->__construct()
+#11 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(64): AnjunganBaseController->__construct()
+#12 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): AnjunganMenuController->__construct()
+#13 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#14 {main}  
+[2026-08-09 23:34:32] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(48): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(53): AdminModulController->__construct()
+#11 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): AnjunganController->__construct()
+#12 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#13 {main}  
+[2026-08-09 23:35:01] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:35:09] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:35:42] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:36:45] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:36:58] production.ERROR: GuzzleHttp\Exception\ConnectException: cURL error 28: Failed to connect to pantau.opensid.my.id port 443: Timed out (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://pantau.opensid.my.id/api/track/desa?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw in D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php:277
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(207): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(159): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#3 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(28): GuzzleHttp\Handler\CurlHandler->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#4 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(48): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#5 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\PrepareBodyMiddleware.php(64): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#6 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(31): GuzzleHttp\PrepareBodyMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#7 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\RedirectMiddleware.php(71): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#8 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(66): GuzzleHttp\RedirectMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#9 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\HandlerStack.php(75): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#10 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(333): GuzzleHttp\HandlerStack->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#11 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(169): GuzzleHttp\Client->transfer(Object(GuzzleHttp\Psr7\Request), Array)
+#12 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Client->requestAsync('POST', Object(GuzzleHttp\Psr7\Uri), Array)
+#13 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://pantau....', Array)
+#14 D:\laragon\www\website-sekaran\donjo-app\helpers\opensid_helper.php(273): GuzzleHttp\Client->post('https://pantau....', Array)
+#15 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(151): httpPost('https://pantau....', Array)
+#16 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(72): App\Libraries\Tracker->kirimData()
+#17 D:\laragon\www\website-sekaran\donjo-app\core\MY_Controller.php(133): App\Libraries\Tracker->trackDesa()
+#18 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(71): MY_Controller->__construct()
+#19 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#20 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#21 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#22 {main}
+[2026-08-09 23:37:18] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:37:31] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Menu.php(60): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Menu->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:37:57] production.ERROR: GuzzleHttp\Exception\ConnectException: cURL error 28: Operation timed out after 10007 milliseconds with 0 out of 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://layanan.opendesa.id/api/v1/pelanggan/pemesanan in D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php:277
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(207): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(159): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#3 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(28): GuzzleHttp\Handler\CurlHandler->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#4 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(48): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1256): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1222): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#7 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1208): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#8 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\PrepareBodyMiddleware.php(64): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#9 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(38): GuzzleHttp\PrepareBodyMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#10 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\RedirectMiddleware.php(71): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#11 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(63): GuzzleHttp\RedirectMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#12 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\HandlerStack.php(75): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#13 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(333): GuzzleHttp\HandlerStack->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#14 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(169): GuzzleHttp\Client->transfer(Object(GuzzleHttp\Psr7\Request), Array)
+#15 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Client->requestAsync('POST', Object(GuzzleHttp\Psr7\Uri), Array)
+#16 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1053): GuzzleHttp\Client->request('POST', 'https://layanan...', Array)
+#17 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(894): Illuminate\Http\Client\PendingRequest->sendRequest('POST', 'https://layanan...', Array)
+#18 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#19 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#20 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#21 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#22 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(205): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#23 D:\laragon\www\website-sekaran\vendor\illuminate\cache\Repository.php(396): Web_Controller::{closure}()
+#24 D:\laragon\www\website-sekaran\vendor\illuminate\cache\CacheManager.php(429): Illuminate\Cache\Repository->remember('tema_premium', 604800, Object(Closure))
+#25 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(229): Illuminate\Cache\CacheManager->__call('remember', Array)
+#26 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(177): Web_Controller->pemesanan()
+#27 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(83): Web_Controller->viewShare()
+#28 D:\laragon\www\website-sekaran\donjo-app\controllers\fweb\Utama.php(51): Web_Controller->__construct()
+#29 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Utama->__construct()
+#30 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#31 {main}
+
+Next Illuminate\Http\Client\ConnectionException: cURL error 28: Operation timed out after 10007 milliseconds with 0 out of 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://layanan.opendesa.id/api/v1/pelanggan/pemesanan in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php:930
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#3 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#4 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(205): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\cache\Repository.php(396): Web_Controller::{closure}()
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\cache\CacheManager.php(429): Illuminate\Cache\Repository->remember('tema_premium', 604800, Object(Closure))
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(229): Illuminate\Cache\CacheManager->__call('remember', Array)
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(177): Web_Controller->pemesanan()
+#9 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(83): Web_Controller->viewShare()
+#10 D:\laragon\www\website-sekaran\donjo-app\controllers\fweb\Utama.php(51): Web_Controller->__construct()
+#11 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Utama->__construct()
+#12 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#13 {main}  
+[2026-08-09 23:46:56] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:46:57] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(93): Illuminate\Http\Client\Response->throw()
+#2 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(533): Theme->index()
+#3 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#4 {main}  
+[2026-08-09 23:47:04] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:47:13] production.ERROR: GuzzleHttp\Exception\ConnectException: cURL error 28: Failed to connect to pantau.opensid.my.id port 443: Timed out (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://pantau.opensid.my.id/api/track/desa?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw in D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php:277
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(207): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(159): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#3 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(28): GuzzleHttp\Handler\CurlHandler->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#4 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(48): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#5 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\PrepareBodyMiddleware.php(64): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#6 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(31): GuzzleHttp\PrepareBodyMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#7 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\RedirectMiddleware.php(71): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#8 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(66): GuzzleHttp\RedirectMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#9 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\HandlerStack.php(75): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#10 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(333): GuzzleHttp\HandlerStack->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#11 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(169): GuzzleHttp\Client->transfer(Object(GuzzleHttp\Psr7\Request), Array)
+#12 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Client->requestAsync('POST', Object(GuzzleHttp\Psr7\Uri), Array)
+#13 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://pantau....', Array)
+#14 D:\laragon\www\website-sekaran\donjo-app\helpers\opensid_helper.php(273): GuzzleHttp\Client->post('https://pantau....', Array)
+#15 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(151): httpPost('https://pantau....', Array)
+#16 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(72): App\Libraries\Tracker->kirimData()
+#17 D:\laragon\www\website-sekaran\donjo-app\core\MY_Controller.php(133): App\Libraries\Tracker->trackDesa()
+#18 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(71): MY_Controller->__construct()
+#19 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#20 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#21 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#22 {main}
+[2026-08-09 23:47:32] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:47:38] production.ERROR: GuzzleHttp\Exception\ConnectException: cURL error 35: OpenSSL SSL_connect: Connection was reset in connection to layanan.opendesa.id:443  (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://layanan.opendesa.id/api/v1/themes?page=1&per_page=10 in D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php:277
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(207): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(159): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#3 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(28): GuzzleHttp\Handler\CurlHandler->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#4 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(48): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1256): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1222): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#7 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1208): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#8 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\PrepareBodyMiddleware.php(35): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#9 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(38): GuzzleHttp\PrepareBodyMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#10 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\RedirectMiddleware.php(71): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#11 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(63): GuzzleHttp\RedirectMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#12 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\HandlerStack.php(75): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#13 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(333): GuzzleHttp\HandlerStack->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#14 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(169): GuzzleHttp\Client->transfer(Object(GuzzleHttp\Psr7\Request), Array)
+#15 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Client->requestAsync('GET', Object(GuzzleHttp\Psr7\Uri), Array)
+#16 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(1053): GuzzleHttp\Client->request('GET', 'https://layanan...', Array)
+#17 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(894): Illuminate\Http\Client\PendingRequest->sendRequest('GET', 'https://layanan...', Array)
+#18 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#19 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#20 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(771): Illuminate\Http\Client\PendingRequest->send('GET', 'https://layanan...', Array)
+#21 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(91): Illuminate\Http\Client\PendingRequest->get('https://layanan...', Array)
+#22 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(533): Theme->index()
+#23 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#24 {main}
+
+Next Illuminate\Http\Client\ConnectionException: cURL error 35: OpenSSL SSL_connect: Connection was reset in connection to layanan.opendesa.id:443  (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://layanan.opendesa.id/api/v1/themes?page=1&per_page=10 in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php:930
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(771): Illuminate\Http\Client\PendingRequest->send('GET', 'https://layanan...', Array)
+#3 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(91): Illuminate\Http\Client\PendingRequest->get('https://layanan...', Array)
+#4 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(533): Theme->index()
+#5 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#6 {main}  
+[2026-08-09 23:47:50] production.ERROR: GuzzleHttp\Exception\ConnectException: cURL error 28: Operation timed out after 4009 milliseconds with 0 out of 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://pantau.opensid.my.id/api/track/desa?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw in D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php:277
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(207): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php(159): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#3 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(28): GuzzleHttp\Handler\CurlHandler->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#4 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Handler\Proxy.php(48): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#5 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\PrepareBodyMiddleware.php(64): GuzzleHttp\Handler\Proxy::GuzzleHttp\Handler\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#6 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(31): GuzzleHttp\PrepareBodyMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#7 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\RedirectMiddleware.php(71): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#8 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Middleware.php(66): GuzzleHttp\RedirectMiddleware->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#9 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\HandlerStack.php(75): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Request), Array)
+#10 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(333): GuzzleHttp\HandlerStack->__invoke(Object(GuzzleHttp\Psr7\Request), Array)
+#11 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(169): GuzzleHttp\Client->transfer(Object(GuzzleHttp\Psr7\Request), Array)
+#12 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\Client.php(189): GuzzleHttp\Client->requestAsync('POST', Object(GuzzleHttp\Psr7\Uri), Array)
+#13 D:\laragon\www\website-sekaran\vendor\guzzlehttp\guzzle\src\ClientTrait.php(95): GuzzleHttp\Client->request('POST', 'https://pantau....', Array)
+#14 D:\laragon\www\website-sekaran\donjo-app\helpers\opensid_helper.php(273): GuzzleHttp\Client->post('https://pantau....', Array)
+#15 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(151): httpPost('https://pantau....', Array)
+#16 D:\laragon\www\website-sekaran\app\Libraries\Tracker.php(72): App\Libraries\Tracker->kirimData()
+#17 D:\laragon\www\website-sekaran\donjo-app\core\MY_Controller.php(133): App\Libraries\Tracker->trackDesa()
+#18 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(70): MY_Controller->__construct()
+#19 D:\laragon\www\website-sekaran\donjo-app\controllers\fweb\Utama.php(51): Web_Controller->__construct()
+#20 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Utama->__construct()
+#21 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#22 {main}
+[2026-08-09 23:47:53] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(205): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\vendor\illuminate\cache\Repository.php(396): Web_Controller::{closure}()
+#10 D:\laragon\www\website-sekaran\vendor\illuminate\cache\CacheManager.php(429): Illuminate\Cache\Repository->remember('tema_premium', 604800, Object(Closure))
+#11 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(229): Illuminate\Cache\CacheManager->__call('remember', Array)
+#12 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(177): Web_Controller->pemesanan()
+#13 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(83): Web_Controller->viewShare()
+#14 D:\laragon\www\website-sekaran\donjo-app\controllers\fweb\Utama.php(51): Web_Controller->__construct()
+#15 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Utama->__construct()
+#16 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#17 {main}  
+[2026-08-09 23:48:43] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:48:48] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(82): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(57): Admin_Controller->__construct()
+#10 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Theme->__construct()
+#11 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#12 {main}  
+[2026-08-09 23:48:49] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\donjo-app\controllers\Theme.php(93): Illuminate\Http\Client\Response->throw()
+#2 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(533): Theme->index()
+#3 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#4 {main}  
+[2026-08-09 23:49:10] production.ERROR: Illuminate\Http\Client\RequestException: HTTP request returned status code 401:
+{
+    "message": "Token not provided"
+}
+ in D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php:272
+Stack trace:
+#0 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\Response.php(289): Illuminate\Http\Client\Response->toException()
+#1 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(911): Illuminate\Http\Client\Response->throw(Object(Closure))
+#2 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(320): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(Object(Illuminate\Http\Client\Response))
+#3 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(926): tap(Object(Illuminate\Http\Client\Response), Object(Closure))
+#4 D:\laragon\www\website-sekaran\vendor\illuminate\support\helpers.php(261): Illuminate\Http\Client\PendingRequest->Illuminate\Http\Client\{closure}(1)
+#5 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(938): retry(0, Object(Closure), 100, Object(Closure))
+#6 D:\laragon\www\website-sekaran\vendor\illuminate\http\Client\PendingRequest.php(799): Illuminate\Http\Client\PendingRequest->send('POST', 'https://layanan...', Array)
+#7 D:\laragon\www\website-sekaran\donjo-app\core\Admin_Controller.php(246) : eval()'d code(1) : eval()'d code(168): Illuminate\Http\Client\PendingRequest->post('https://layanan...')
+#8 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(205): Modules\Pelanggan\Services\PelangganService::perbaruiLangganan()
+#9 D:\laragon\www\website-sekaran\vendor\illuminate\cache\Repository.php(396): Web_Controller::{closure}()
+#10 D:\laragon\www\website-sekaran\vendor\illuminate\cache\CacheManager.php(429): Illuminate\Cache\Repository->remember('tema_premium', 604800, Object(Closure))
+#11 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(229): Illuminate\Cache\CacheManager->__call('remember', Array)
+#12 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(177): Web_Controller->pemesanan()
+#13 D:\laragon\www\website-sekaran\donjo-app\core\Web_Controller.php(83): Web_Controller->viewShare()
+#14 D:\laragon\www\website-sekaran\donjo-app\controllers\fweb\Utama.php(51): Web_Controller->__construct()
+#15 D:\laragon\www\website-sekaran\vendor\codeigniter\framework\system\core\CodeIgniter.php(519): Utama->__construct()
+#16 D:\laragon\www\website-sekaran\index.php(284): require_once('D:\\laragon\\www\\...')
+#17 {main}  

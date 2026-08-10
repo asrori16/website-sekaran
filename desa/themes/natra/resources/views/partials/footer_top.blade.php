@@ -23,46 +23,88 @@
     </div>
 @endif
 
-<div class="footer_top">
+<div class="footer_top_new">
     <div class="container">
         <div class="row">
-            <div class="col-lg-4 col-md-4 col-sm-4">
-                <div class="single_footer_top wow fadeInRight">
-                    <h2>{{ ucwords(setting('sebutan_desa')) }} {{ ucwords($desa['nama_desa']) }}</h2>
-                    <p>{{ $desa['alamat_kantor'] }}<br>{{ ucwords(setting('sebutan_kecamatan') . ' ' . $desa['nama_kecamatan']) }} {{ ucwords(setting('sebutan_kabupaten') . ' ' . $desa['nama_kabupaten']) }} Provinsi {{ $desa['nama_propinsi'] }} Kode Pos {{ $desa['kode_pos'] }}</p>
-                    <p>
-                        @if (!empty($desa['email_desa']))
-                            Email: {{ $desa['email_desa'] }}
-                        @endif
-                        <br />
-                        @if (!empty($desa['telepon']))
-                            Telp: {{ $desa['telepon'] }}
-                        @endif
-                    </p>
+            <!-- Column 1: Brand Info -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="margin-bottom: 30px;">
+                <div class="footer-logo-brand">
+                    <img src="{{ gambar_desa($desa['logo']) }}" alt="{{ $desa['nama_desa'] }}" />
+                    <div>
+                        <h3>DESA SEKARAN</h3>
+                        <span style="font-size: 12px; color: #b3d4c6; font-weight: 500;">Kec. Sekaran, Kab. Lamongan</span>
+                    </div>
                 </div>
-            </div>
-            <div class="col-lg-4 col-md-4 col-sm-4">
-                <div class="single_footer_top wow fadeInDown">
-                    <h2>Kategori</h2>
-                    <ul class="labels_nav">
-                        @foreach ($menu_kiri as $data)
-                            <li><a href="{{ site_url('artikel/kategori/' . $data['slug']) }}">{{ $data['kategori'] }}</a></li>
-                        @endforeach
-                    </ul>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-4 col-sm-4">
-                <div class="single_footer_top wow fadeInRight">
-                    @if (setting('tte'))
-                        <img src="{{ asset('assets/images/bsre.png?v', false) }}" alt="Bsre" class="img-responsive" style="width: 185px;" />
-                    @endif
+                <p class="footer-desc">
+                    Desa Sekaran, Kecamatan Sekaran, Kabupaten Lamongan, Provinsi Jawa Timur.
+                </p>
+                <div class="footer-social-links">
                     @foreach ($sosmed as $data)
                         @if (!empty($data['link']))
-                            <a href="{{ $data['link'] }}" rel="noopener noreferrer" target="_blank">
-                                <img src="{{ $data['icon'] }}" alt="{{ $data['nama'] }}" style="width:50px;height:50px;" />
+                            @php
+                                $icon_class = 'fa-globe';
+                                if (stripos($data['nama'], 'facebook') !== false) $icon_class = 'fa-facebook';
+                                elseif (stripos($data['nama'], 'instagram') !== false) $icon_class = 'fa-instagram';
+                                elseif (stripos($data['nama'], 'youtube') !== false) $icon_class = 'fa-youtube-play';
+                                elseif (stripos($data['nama'], 'twitter') !== false) $icon_class = 'fa-twitter';
+                                elseif (stripos($data['nama'], 'whatsapp') !== false) $icon_class = 'fa-whatsapp';
+                                elseif (stripos($data['nama'], 'telegram') !== false) $icon_class = 'fa-telegram';
+                            @endphp
+                            <a href="{{ $data['link'] }}" class="social-icon-btn" rel="noopener noreferrer" target="_blank" title="{{ $data['nama'] }}">
+                                <i class="fa {{ $icon_class }}"></i>
                             </a>
                         @endif
                     @endforeach
+                    <a href="mailto:{{ $desa['email_desa'] ?? 'info@desasekaran.id' }}" class="social-icon-btn"><i class="fa fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Menu -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="margin-bottom: 30px;">
+                <h4 class="footer-col-title">Menu</h4>
+                <ul class="footer-links">
+                    <li><a href="{{ site_url() }}">Beranda</a></li>
+                    @foreach (menu_tema() as $menu)
+                        <li><a href="{{ $menu['link'] }}">{{ $menu['nama'] }}</a></li>
+                    @endforeach
+                </ul>
+            </div>
+
+            <!-- Column 3: Informasi / Kategori -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="margin-bottom: 30px;">
+                <h4 class="footer-col-title">Informasi</h4>
+                <ul class="footer-links">
+                    @if (count($menu_kiri) > 0)
+                        @foreach ($menu_kiri as $data)
+                            <li><a href="{{ site_url('artikel/kategori/' . $data['slug']) }}">{{ $data['kategori'] }}</a></li>
+                        @endforeach
+                    @else
+                        <li><a href="{{ site_url('arsip') }}">Arsip Artikel</a></li>
+                        <li><a href="{{ site_url('galeri') }}">Galeri Foto</a></li>
+                        <li><a href="{{ site_url('dokumen') }}">Dokumen Publik</a></li>
+                    @endif
+                </ul>
+            </div>
+
+            <!-- Column 4: Kontak Kami -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="margin-bottom: 30px;">
+                <h4 class="footer-col-title">Kontak Kami</h4>
+                
+                <div class="footer-contact-item">
+                    <i class="fa fa-map-marker"></i>
+                    <p>
+                        {{ $desa['alamat_kantor'] ?? 'Desa Sekaran' }}, Kec. Sekaran, Kab. Lamongan, Jawa Timur {{ $desa['kode_pos'] ?? '62261' }}
+                    </p>
+                </div>
+                
+                <div class="footer-contact-item">
+                    <i class="fa fa-phone"></i>
+                    <p>{{ $desa['telepon'] ?? '0322-XXXXXXX' }}</p>
+                </div>
+                
+                <div class="footer-contact-item">
+                    <i class="fa fa-envelope"></i>
+                    <p>{{ $desa['email_desa'] ?? 'info@desasekaran.id' }}</p>
                 </div>
             </div>
         </div>

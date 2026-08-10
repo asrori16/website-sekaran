@@ -4,21 +4,19 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     @include('theme::commons.meta')
-    <!-- </head> -->
 </head>
 
 <body onLoad="renderDate()">
     <a class="scrollToTop" href="#"><i class="fa fa-angle-up"></i></a>
-    <div class="container" style="background-color: #f6f6f6;">
-        <header id="header">
-            @include('theme::partials.header')
-        </header>
-        <div id="navarea">
-            @include('theme::partials.menu_head')
-        </div>
-        <div>
-            @yield('layout')
-        </div>
+
+    <!-- Header & Navigation -->
+    <header id="header" style="position: sticky; top: 0; z-index: 9999;">
+        @include('theme::partials.header')
+    </header>
+
+    <!-- Main Content -->
+    <div style="background-color: #fafafa;">
+        @yield('layout')
     </div>
     <footer id="footer">
         @include('theme::partials.footer_top')

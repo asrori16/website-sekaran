@@ -1,54 +1,121 @@
-@extends('theme::layouts.right-sidebar')
+@extends('theme::template')
+
 @push('styles')
-    <style>
-        .pagination {
-            position: relative;
-            z-index: 1000;
-        }
-    </style>
+<style>
+    .pagination {
+        position: relative;
+        z-index: 1000;
+    }
+</style>
 @endpush
-@section('content')
-    <div class="content_left" style="margin-bottom:10px;">
-        <div class="archive_style_1">
-            <div style="margin-top:10px;">
-                @if (!empty($teks_berjalan))
-                    <marquee onmouseover="this.stop()" onmouseout="this.start()">
-                        @include('theme::layouts.teks_berjalan')
-                    </marquee>
-                @endif
+
+@section('layout')
+<div class="homepage-main">
+    <!-- Marquee Text -->
+    @if (!empty($teks_berjalan))
+    <div class="marquee-container">
+        <marquee onmouseover="this.stop()" onmouseout="this.start()">
+            @include('theme::layouts.teks_berjalan')
+        </marquee>
+    </div>
+    @endif
+
+    <!-- Hero Slider -->
+    @include('theme::partials.slider')
+
+    <!-- Corona Widgets -->
+    @if (setting('covid_data'))
+    <div class="container" style="margin: 40px auto;">
+        @include('theme::partials.corona-widget')
+    </div>
+    @endif
+    @if (setting('covid_desa'))
+    <div class="container" style="margin: 40px auto;">
+        @include('theme::partials.corona-local')
+    </div>
+    @endif
+
+    <!-- Latest News Section -->
+    <div class="news-section">
+        <div class="container">
+            <div class="section-header-flex">
+                <h2 class="section-title-new">Berita Terbaru</h2>
+                <a href="{{ site_url('arsip') }}" class="section-link-new">Lihat Semua Berita <i class="fa fa-angle-right"></i></a>
             </div>
-            @include('theme::partials.slider')
-            @if (setting('covid_data'))
-                @include('theme::partials.corona-widget')
-            @endif
-            @if (setting('covid_desa'))
-                @include('theme::partials.corona-local')
-            @endif
-            @if ($headline)
-                @include('theme::partials.artikel.list', ['post' => $headline])
+
+            @if ($artikel->count() > 0 || $headline)
+            <div class="news-grid">
+                @if ($headline)
+                @include('theme::partials.artikel.card-item', ['post' => $headline])
+                @endif
+                @foreach ($artikel as $post)
+                @include('theme::partials.artikel.card-item', ['post' => $post])
+                @endforeach
+            </div>
+
+            <!-- Pagination -->
+            <div style="text-align: center; margin-top: 40px;">
+                @include('theme::commons.page')
+            </div>
+            @else
+            @include('theme::partials.artikel.empty', ['title' => 'Artikel'])
             @endif
         </div>
-        @php $title = (!empty($judul_kategori)) ? $judul_kategori : 'Artikel Terkini' @endphp
-        @if (is_array($title))
-            @foreach ($title as $item)
-                @php $title = $item @endphp
-            @endforeach
-        @endif
-        <div class="single_category wow fadeInDown">
-            <h2> <span class="bold_line"><span></span></span> <span class="solid_line"></span> <span class="title_text">{{ $title }}</span> </h2>
-        </div>
-        @if ($artikel->count() > 0)
-            <div class="single_category wow fadeInDown" style="position: relative; z-index: 10000;">
-                <div class="archive_style_1">
-                    @foreach ($artikel as $post)
-                        @include('theme::partials.artikel.list', ['post' => $post])
-                    @endforeach
+    </div>
+
+    <!-- Potensi Desa Section -->
+    @include('theme::partials.potensi')
+
+    <!-- Statistics Section -->
+    <div class="stats-section-new">
+        <div class="container">
+            <div class="section-header-flex" style="margin-bottom: 45px;">
+                <h2 class="section-title-new">Statistik Desa</h2>
+            </div>
+
+            <div class="stats-row-new">
+                <div class="stat-item-new">
+                    <div class="stat-icon"><i class="fa fa-users"></i></div>
+                    <div>
+                        <h4>{{ isset($desa['jumlah_penduduk']) ? number_format($desa['jumlah_penduduk']) : '6.245' }}</h4>
+                        <p>Jumlah Penduduk</p>
+                    </div>
+                </div>
+                <div class="stat-item-new">
+                    <div class="stat-icon"><i class="fa fa-male"></i></div>
+                    <div>
+                        <h4>{{ isset($desa['laki_laki']) ? number_format($desa['laki_laki']) : '3.145' }}</h4>
+                        <p>Laki-laki</p>
+                    </div>
+                </div>
+                <div class="stat-item-new">
+                    <div class="stat-icon"><i class="fa fa-female"></i></div>
+                    <div>
+                        <h4>{{ isset($desa['perempuan']) ? number_format($desa['perempuan']) : '3.100' }}</h4>
+                        <p>Perempuan</p>
+                    </div>
+                </div>
+                <div class="stat-item-new">
+                    <div class="stat-icon"><i class="fa fa-home"></i></div>
+                    <div>
+                        <h4>{{ isset($desa['jumlah_kk']) ? number_format($desa['jumlah_kk']) : '1.842' }}</h4>
+                        <p>Jumlah KK</p>
+                    </div>
+                </div>
+                <div class="stat-item-new">
+                    <div class="stat-icon"><i class="fa fa-map-o"></i></div>
+                    <div>
+                        <h4>{{ isset($desa['luas_wilayah']) ? number_format($desa['luas_wilayah']) : '1.256' }} Ha</h4>
+                        <p>Luas Wilayah</p>
+                    </div>
                 </div>
             </div>
-            @include('theme::commons.page')
-        @else
-            @include('theme::partials.artikel.empty', ['title' => $title])
-        @endif
-
+            <div class="stat-note">
+                Sumber: Data Monografi Desa Sekaran Tahun 2026
+            </div>
+        </div>
     </div>
+</div>
+
+</div>
 @endsection

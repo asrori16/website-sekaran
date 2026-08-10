@@ -36,7 +36,7 @@
 <link rel="stylesheet" href="{{ asset('css/mapbox-gl.css') }}" />
 <link rel="stylesheet" href="{{ asset('css/peta.css') }}">
 <link rel="stylesheet" href="{{ asset('bootstrap/css/dataTables.bootstrap.min.css') }}">
-<link rel="stylesheet" href="{{ theme_asset('css/custom.css') }}">
+<link rel="stylesheet" href="{{ theme_asset('css/custom.css') }}?v={{ time() }}">
 @stack('styles')
 @if (isset($single_artikel))
     <meta property="og:title" content="{{ htmlspecialchars($single_artikel['judul']) }}" />
